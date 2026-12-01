@@ -1,0 +1,13 @@
+countrycode,variable,first_year,last_year,n_available,missing_in_requested_sample
+ESP,rgdpna,1950,2023,74,0
+ESP,rnna,1950,2023,74,0
+ESP,emp,1950,2023,74,0
+ESP,avh,1950,2023,74,0
+ESP,hc,1950,2023,74,0
+ESP,labsh,1950,2023,74,0
+PRT,rgdpna,1950,2023,74,0
+PRT,rnna,1950,2023,74,0
+PRT,emp,1950,2023,74,0
+PRT,avh,1950,2023,74,0
+PRT,hc,1950,2023,74,0
+PRT,labsh,1950,2023,74,0

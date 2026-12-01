@@ -1,0 +1,14 @@
+{
+  "source": "Penn World Table 11.0",
+  "source_url": "https://dataverse.nl/api/access/datafile/554105",
+  "doi": "10.34894/FABVLR",
+  "sha256": "7b337e94f39dfe304bc459e433f8ce0624496c812707ae0c924888f5142b3ab3",
+  "processed_at_utc": "2026-12-01T18:38:39.389381+00:00",
+  "start": 1950,
+  "end": 2000,
+  "alpha": 0.3333333333333333,
+  "labor": "persons",
+  "input_mode": "download_or_cache",
+  "growth_units": "100 times annual log changes; contributions sum to output growth",
+  "tfp_index": "100 in each country's first sample year; not comparable TFP levels"
+}

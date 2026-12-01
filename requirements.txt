@@ -1,0 +1,6 @@
+# Notebook dependencies. The fetch_pwt.py CLI uses only the standard library.
+ipython
+matplotlib
+numpy
+openpyxl
+pandas
