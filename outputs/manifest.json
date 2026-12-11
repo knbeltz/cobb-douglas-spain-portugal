@@ -3,13 +3,10 @@
   "doi": "10.34894/FABVLR",
   "download_url": "https://dataverse.nl/api/access/datafile/554105",
   "sha256": "7b337e94f39dfe304bc459e433f8ce0624496c812707ae0c924888f5142b3ab3",
+  "alpha_method": "fixed across countries and periods",
+  "alpha": 0.3333333333333333,
   "periods": {
     "ESP": [
-      [
-        1950,
-        1959,
-        "Early reform period"
-      ],
       [
         1959,
         1974,
@@ -24,19 +21,9 @@
         1976,
         1986,
         "Post-Franco period"
-      ],
-      [
-        1986,
-        2000,
-        "EU Era"
       ]
     ],
     "PRT": [
-      [
-        1950,
-        1958,
-        "Early reform period"
-      ],
       [
         1958,
         1973,
@@ -51,11 +38,6 @@
         1975,
         1986,
         "Post-Estado Novo"
-      ],
-      [
-        1986,
-        2000,
-        "EU Era"
       ]
     ]
   },
